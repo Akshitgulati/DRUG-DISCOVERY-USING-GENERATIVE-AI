@@ -1,0 +1,12 @@
+{
+  "vocab_size": 92,
+  "d_model": 256,
+  "n_heads": 8,
+  "n_layers": 4,
+  "ffn_dim": 1024,
+  "max_len": 160,
+  "dropout": 0.15,
+  "pad_id": 0,
+  "bos_id": 1,
+  "eos_id": 2
+}

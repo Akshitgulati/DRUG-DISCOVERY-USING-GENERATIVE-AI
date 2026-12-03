@@ -1,0 +1,6 @@
+{
+    "RDKit Validity (%)": 100.0,
+    "Unique Valid Molecules (%)": 100.0,
+    "Novelty vs Full Dataset (%)": 99.0,
+    "Drug-Likeness Pass Rate (%)": 39.5
+}

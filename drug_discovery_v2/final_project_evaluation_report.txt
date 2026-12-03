@@ -1,0 +1,51 @@
+
+GENERATIVE AI FOR DRUG DISCOVERY
+TRANSFORMER V2 - PROJECT EVALUATION REPORT
+
+1. PROJECT OVERVIEW
+A SELFIES-based Transformer model was developed and trained
+from scratch using molecular structures obtained from ChEMBL.
+
+2. DATASET
+Total original molecules: 10865
+Training molecules: 9778
+Validation molecules: 1087
+Vocabulary size: 92
+
+3. MODEL ARCHITECTURE
+Architecture: Decoder-only causal Transformer
+Embedding dimension: 256
+Attention heads: 8
+Transformer layers: 4
+Feed-forward dimension: 1024
+Trainable parameters: 3,224,576
+
+4. TRAINING PERFORMANCE
+Epochs completed: 30
+Best epoch: 28
+Best validation loss: 0.8036
+Validation token accuracy at best epoch: 74.70%
+
+5. MOLECULAR GENERATION
+Generated molecules: 200
+RDKit-valid molecules: 200
+Validity rate: 100.00%
+Unique valid molecules: 200
+Unique rate among valid: 100.00%
+Novel molecules vs complete dataset: 198
+Novelty rate: 99.00%
+
+6. DRUG-LIKENESS SCREENING
+Candidates passing screening: 79
+Novel candidates passing screening: 78
+
+7. IMPORTANT LIMITATIONS
+The model generates computational molecular candidates.
+RDKit validity and QED scores do not establish biological
+activity, safety, efficacy, or clinical suitability.
+Further computational and experimental validation is required.
+
+Novelty is measured only against the downloaded dataset,
+not every publicly known chemical structure.
+
+END OF REPORT
